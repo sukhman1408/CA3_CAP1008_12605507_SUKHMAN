@@ -1,0 +1,17 @@
+
+    int maximumWealth(int** accounts, int numCustomers, int* bankCounts) {
+    int highestBalance = 0;
+
+    for (int customerIdx = 0; customerIdx < numCustomers; ++customerIdx) {
+        int currentTotal = 0;
+
+        for (int bankIdx = 0; bankIdx < bankCounts[customerIdx]; ++bankIdx) {
+            currentTotal += accounts[customerIdx][bankIdx];
+        }
+
+        highestBalance = (currentTotal > highestBalance) ? currentTotal : highestBalance;
+    }
+
+    return highestBalance;
+
+}
