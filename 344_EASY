@@ -1,0 +1,16 @@
+void reverseString(char* text, int length)
+{
+    int front = 0;
+    int back = length - 1;
+
+    while (front < back)
+    {
+        char holder = text[front];
+        text[front] = text[back];
+        text[back] = holder;
+
+        front++;
+        back--;
+    }
+
+}
