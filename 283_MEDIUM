@@ -1,0 +1,18 @@
+
+void moveZeroes(int* line, int len)
+{
+    int put = 0;
+
+    for (int look = 0; look < len; look++)
+    {
+        if (line[look] != 0)
+        {
+            int save = line[look];
+            line[look] = line[put];
+            line[put] = save;
+
+            put++;
+        }
+    }
+    
+}
