@@ -1,0 +1,14 @@
+
+    int* runningSum(int* arr, int len, int* outSize) {
+    *outSize = len;
+    int* prefixSums = (int*)malloc(len * sizeof(int));
+    
+    int currentTotal = 0;
+    for (int idx = 0; idx < len; idx++) {
+        currentTotal += arr[idx];
+        prefixSums[idx] = currentTotal;
+    }
+    
+    return prefixSums;
+
+}
