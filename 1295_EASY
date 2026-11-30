@@ -1,0 +1,20 @@
+int findNumbers(int* nums, int numsSize) {
+    int evenDigitTotal = 0;
+
+    for (int idx = 0; idx < numsSize; idx++) {
+        int digitLength = 0;
+        int currentVal = nums[idx];
+
+        while (currentVal > 0) {
+            digitLength++;
+            currentVal /= 10;
+        }
+
+        if (digitLength % 2 == 0) {
+            evenDigitTotal++;
+        }
+    }
+
+    return evenDigitTotal;
+}
+  
