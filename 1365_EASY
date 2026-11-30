@@ -1,0 +1,27 @@
+
+int* smallerNumbersThanCurrent(int* arr, int length, int* outSize) 
+{
+    int* answer = (int*)calloc(length, sizeof(int));
+    *outSize = length;
+
+    int currentIdx = 0;
+    while (currentIdx < length) 
+    {
+        int smallerCount = 0;
+        
+        for (int scanIdx = 0; scanIdx < length; scanIdx++) 
+        {
+            if (arr[currentIdx] > arr[scanIdx]) 
+            {
+                smallerCount++;
+            }
+        }
+        
+        answer[currentIdx] = smallerCount;
+        currentIdx++;
+    }
+
+    return answer;
+}
+
+    
