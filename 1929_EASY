@@ -1,0 +1,16 @@
+
+    int* getConcatenation(int* sourceSequence, int sequenceLength, int* outputCapacity)
+{
+    int *mirroredBuffer = malloc(2 * sequenceLength * sizeof(int));
+
+    *outputCapacity = 2 * sequenceLength;
+
+    for(int cursor = 0; cursor < sequenceLength; cursor++)
+    {
+        mirroredBuffer[cursor] = sourceSequence[cursor];
+        mirroredBuffer[cursor + sequenceLength] = sourceSequence[cursor];
+    }
+
+    return mirroredBuffer;
+
+}
