@@ -1,0 +1,14 @@
+
+int missingNumber(int* list, int count)
+{
+    int actual_total = 0;
+    int expected_total = count * (count + 1) / 2;
+
+    for (int index = 0; index < count; index++)
+    {
+        actual_total = actual_total + list[index];
+    }
+
+    return expected_total - actual_total;
+  
+}
